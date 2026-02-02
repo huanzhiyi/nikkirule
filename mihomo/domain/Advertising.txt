@@ -2,6 +2,8 @@
 # AUTHOR: YYDS666
 # UPDATED: 2026-02-02 11:01:27
 # TOTAL: 963
+#+.googlesyndication.com
+#+.googletagservices.com
 +.17gouwuba.com
 +.186078.com
 +.189key.com
@@ -263,8 +265,6 @@
 +.go2cloud.org
 +.googleadservices.com
 +.googleadsserving.cn
-+.googlesyndication.com
-+.googletagservices.com
 +.goufanli100.com
 +.goupaoerdai.com
 +.gouwubang.com
